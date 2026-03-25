@@ -1,12 +1,16 @@
-# Python-generated files
-__pycache__/
-*.py[oc]
-build/
-dist/
-wheels/
-*.egg-info
+# # Python-generated files
+# __pycache__/
+# *.py[oc]
+# build/
+# dist/
+# wheels/
+# *.egg-info
 
-# Virtual environments
-.venv
+# # Virtual environments
+# .venv
 
-# Other
+# # Other
+# main.py
+
+*
+!README.md
