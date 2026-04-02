@@ -4,6 +4,7 @@ import pytest
 from constants import RouteData
 from pages import MainPage, PickerPage
 
+
 class TestOrderPreparation:
 
     @allure.title('Проверка переключения на маршрут "Оптимальный"')

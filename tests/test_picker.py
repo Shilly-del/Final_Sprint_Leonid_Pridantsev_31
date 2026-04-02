@@ -1,7 +1,8 @@
 import allure
 
-from constants import RouteData
+from constants import RouteData, SameAddresses
 from pages import MainPage, PickerPage
+
 
 class TestPicker:
 
@@ -30,5 +31,5 @@ class TestPicker:
         text = picker.get_picker_text()
         duration = picker.get_picker_duration()
 
-        assert text == 'Авто Бесплатно'
-        assert duration == 'В пути 0 мин.'
+        assert text == SameAddresses.TEXT
+        assert duration == SameAddresses.DURATION

@@ -4,7 +4,6 @@ from locators import MainLoc
 from pages.base_page import BasePage
 
 
-
 class MainPage(BasePage):
 
     @allure.step('Ждём загрузку')

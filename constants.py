@@ -12,3 +12,7 @@ class CallTaxiText:
     TALK = 'Если мысли не выходят из головы'
     CONS = 'Если хочется свернуться калачиком'
     GLOSSY = 'Если нужно блистать'
+
+class SameAddresses:
+    TEXT = 'Авто Бесплатно'
+    DURATION = 'В пути 0 мин.'

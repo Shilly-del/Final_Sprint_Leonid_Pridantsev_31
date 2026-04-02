@@ -5,7 +5,6 @@ from pages.base_page import BasePage
 from helpers.helper import get_disable_type_name
 
 
-
 class PickerPage(BasePage):
 
     @allure.step('Ждём загрузку')

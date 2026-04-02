@@ -3,6 +3,7 @@ import allure
 from locators import TaxiWaitLoc
 from pages.base_page import BasePage
 
+
 class TaxiWaitPage(BasePage):
 
     @allure.step('Ждём загрузку')

@@ -5,6 +5,7 @@ from constants import RouteData
 from pages import MainPage, PickerPage, TaxiPage
 from helpers.helper import taxi_types_list
 
+
 class TestCallTaxi:
 
     @allure.title('Проверка формы заказа такси')
@@ -24,7 +25,6 @@ class TestCallTaxi:
         absent = taxi.check_taxi_types()
 
         assert len(absent) == 0, f'Не нашёлся тип такси {absent}'
-    
 
     @allure.title('Проверка иконок информации формы заказа такси')
     @pytest.mark.parametrize("taxi_type, expected_text", taxi_types_list())

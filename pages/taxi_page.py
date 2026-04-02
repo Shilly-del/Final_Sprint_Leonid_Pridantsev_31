@@ -103,7 +103,6 @@ class TaxiPage(BasePage):
         self.set_sms_code()
         self.click_confirm()
 
-
     @allure.step('Открываем список "Требования к заказу"')
     def open_order_req(self):
         self.click(TaxiLoc.ORDER_REQ)

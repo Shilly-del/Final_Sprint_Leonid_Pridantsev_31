@@ -4,6 +4,7 @@ import pytest
 from constants import RouteData
 from pages import MainPage, PickerPage, TaxiPage, TaxiWaitPage, TaxiOrderPage
 
+
 class TestTaxiWait:
 
     @allure.title('Проверка формы ожидания такси (Тариф - "Рабочий" + столик для ноутбука)')
