@@ -1,9 +1,12 @@
 [project]
-name = "final-sprint-leonid-pridantsev-31"
+name = "Sprint_14"
 version = "0.1.0"
 description = "Add your description here"
 readme = "README.md"
 requires-python = ">=3.13"
 dependencies = [
+    "requests>=2.33.1",
     "ruff>=0.15.7",
+    "selenium-wire>=5.1.0",
+    "setuptools>=82.0.1",
 ]
